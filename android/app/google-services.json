@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "909179047119",
+    "project_id": "bunkbites-9a5cf",
+    "storage_bucket": "bunkbites-9a5cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909179047119:android:d54ef866a5f769eb137bba",
+        "android_client_info": {
+          "package_name": "com.example.bunk_bites"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeBqhbZEaF6ZN697gmXHvUy_zz2Lz4AME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909179047119:android:e5a22b23013342bc137bba",
+        "android_client_info": {
+          "package_name": "com.yoranza.bunkbitesadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeBqhbZEaF6ZN697gmXHvUy_zz2Lz4AME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
